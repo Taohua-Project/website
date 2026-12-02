@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-t="title.apply">应用指南 · 桃花计划</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" data-t="desc.apply" content="桃花标准使用说明：等级判定与标记方法，附标记计算器。">
+<link rel="canonical" href="https://taohua.kfdzcoffee.cn/apply.html">
+<link rel="alternate" hreflang="zh-CN" href="https://taohua.kfdzcoffee.cn/apply.html?lang=zh">
+<link rel="alternate" hreflang="en" href="https://taohua.kfdzcoffee.cn/apply.html?lang=en">
+<link rel="alternate" hreflang="fr" href="https://taohua.kfdzcoffee.cn/apply.html?lang=fr">
+<link rel="alternate" hreflang="es" href="https://taohua.kfdzcoffee.cn/apply.html?lang=es">
+<link rel="alternate" hreflang="ru" href="https://taohua.kfdzcoffee.cn/apply.html?lang=ru">
+<link rel="alternate" hreflang="ar" href="https://taohua.kfdzcoffee.cn/apply.html?lang=ar">
+<link rel="alternate" hreflang="ja" href="https://taohua.kfdzcoffee.cn/apply.html?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://taohua.kfdzcoffee.cn/apply.html?lang=ko">
+<link rel="alternate" hreflang="x-default" href="https://taohua.kfdzcoffee.cn/apply.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="桃花计划" data-t="brand">
+<meta property="og:title" content="应用指南 · 桃花计划" data-t="title.apply">
+<meta property="og:description" content="桃花标准使用说明：等级判定与标记方法，附标记计算器。" data-t="desc.apply">
+<meta property="og:url" content="https://taohua.kfdzcoffee.cn/apply.html">
+<meta property="og:image" content="https://taohua.kfdzcoffee.cn/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN" id="ogLocale">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="应用指南 · 桃花计划" data-t="title.apply">
+<meta name="twitter:description" content="桃花标准使用说明：等级判定与标记方法，附标记计算器。" data-t="desc.apply">
+<meta name="twitter:image" content="https://taohua.kfdzcoffee.cn/og-image.png">
+<meta name="taohua-ail" content="AIL-4">
+<meta name="taohua-ail-ideation" content="3">
+<meta name="taohua-ail-drafting" content="4">
+<meta name="taohua-pr" content="false">
+<meta name="taohua-hcr" content="true">
+<link rel="stylesheet" href="assets/style.css?v=20261130l">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img class="brand-logo" src="logo.svg" alt=""><span><b data-t="brand">桃花计划</b><i>Taohua Project</i></span></a>
+    <nav><a href="declaration.html" data-t="nav.declaration" data-nav="declaration" class="nav-link">桃花宣言</a>
+      <a href="standard.html" data-t="nav.standard" data-nav="standard" class="nav-link">桃花标准</a>
+      <a href="apply.html" data-t="nav.apply" data-nav="apply" class="nav-link active">应用指南</a>
+      <a href="disclaimer.html" data-t="nav.disclaimer" data-nav="disclaimer" class="nav-link">免责声明</a>
+      <a href="about.html" data-t="nav.about" data-nav="about" class="nav-link">关于我们</a></nav>
+    <div id="lang" class="lang-select" aria-label="Language"></div>
+  </div>
+</header>
+<div class="mt-banner" id="mtBanner" hidden><span data-t="banner.text">本页面为机器翻译，仅供参考，请以中文原文为准。</span><button id="mtClose" type="button" data-t="banner.close">关闭</button></div>
+<main class="wrap">
+
+    <div class="doc-layout">
+      <aside class="rail" aria-label="本页目录">
+        <div class="rail-inner">
+          <p class="rail-title" data-t="rail">本页目录</p>
+          <nav class="rail-nav"></nav>
+        </div>
+      </aside>
+    <article class="doc" data-toc>
+      <header class="page-head">
+        <p class="eyebrow" data-t="ap.eyebrow">使用说明</p>
+        <h1 class="doc-title" data-t="ap.title">桃花标准使用说明</h1>
+        <p class="doc-note" data-t="ap.note">适用于以文字为主的独立博客。请按本说明对单篇文章进行等级判定与标记，完整规则以《桃花标准》正文为准。</p>
+      </header>
+
+      
+      <div class="calc" id="markCalc">
+        <div class="calc-head">
+          <span class="calc-title" data-t="ap.calc.title">标记计算器</span>
+          <span class="calc-sub" data-t="ap.calc.sub">回答六个问题，自动生成完整标记、补充披露与页面代码</span>
+        </div>
+
+        <p class="calc-principle" data-t="ap.calc.principle">原则：综合等级 AIL 由构思/研究（I）与起草/成文（D）两个维度等级取高得出，即 AIL = max(I, D)。因此 AIL 必与较高的维度等级相同，可不与较低的维度等级相同；不得高于或者低于较高者。</p>
+
+        <div class="calc-body">
+          <div class="calc-sec">
+            <p class="calc-sec-title"><span data-t="ap.calc.sec.i">构思与研究</span><b class="calc-sec-val" id="secValI">I—</b></p>
+
+            <div class="calc-q">
+              <p class="calc-q-label" data-t="ap.calc.q1">选题与观点：由谁决定？</p>
+              <div class="calc-options" data-q="i1">
+                <button type="button" data-v="0" data-t="ap.calc.q1.a">完全由我决定</button>
+                <button type="button" data-v="2" data-t="ap.calc.q1.b">AI给建议，我选定并深化</button>
+                <button type="button" data-v="3" data-t="ap.calc.q1.c">观点与框架部分采用AI</button>
+                <button type="button" data-v="4" data-t="ap.calc.q1.d">观点与框架主要来自AI</button>
+                <button type="button" data-v="5" data-t="ap.calc.q1.e">完全由AI拟定，我仅确认</button>
+              </div>
+            </div>
+
+            <div class="calc-q">
+              <p class="calc-q-label" data-t="ap.calc.q2">结构与提纲：由谁搭建？</p>
+              <div class="calc-options" data-q="i2">
+                <button type="button" data-v="0" data-t="ap.calc.q2.a">我自己搭</button>
+                <button type="button" data-v="2" data-t="ap.calc.q2.b">AI拟提纲，我实质调整</button>
+                <button type="button" data-v="3" data-t="ap.calc.q2.c">基本沿用AI提纲</button>
+              </div>
+            </div>
+
+            <div class="calc-q">
+              <p class="calc-q-label" data-t="ap.calc.q3">资料：如何获取与整理？</p>
+              <div class="calc-options" data-q="i3">
+                <button type="button" data-v="0" data-t="ap.calc.q3.a">自己检索、阅读</button>
+                <button type="button" data-v="1" data-t="ap.calc.q3.b">AI查资料给线索，我核对</button>
+                <button type="button" data-v="2" data-t="ap.calc.q3.c">AI整理摘要，我直接采用</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-sec">
+            <p class="calc-sec-title"><span data-t="ap.calc.sec.d">起草与成文</span><b class="calc-sec-val" id="secValD">D—</b></p>
+
+            <div class="calc-q">
+              <p class="calc-q-label" data-t="ap.calc.q4">正文：由谁撰写？</p>
+              <div class="calc-options" data-q="d4">
+                <button type="button" data-v="0" data-t="ap.calc.q4.a">全部自己写</button>
+                <button type="button" data-v="1" data-t="ap.calc.q4.b">AI只改错别字、格式</button>
+                <button type="button" data-v="3" data-t="ap.calc.q4.c">AI写部分段落，我改写整合</button>
+                <button type="button" data-v="4" data-t="ap.calc.q4.d">AI写初稿，我实质修改</button>
+                <button type="button" data-v="5" data-t="ap.calc.q4.e">AI写全文，我仅审阅</button>
+              </div>
+            </div>
+
+            <div class="calc-q">
+              <p class="calc-q-label" data-t="ap.calc.q5">标题与摘要：由谁撰写？</p>
+              <div class="calc-options" data-q="d5">
+                <button type="button" data-v="0" data-t="ap.calc.q5.a">自己写</button>
+                <button type="button" data-v="2" data-t="ap.calc.q5.b">AI拟，我选择或修改</button>
+                <button type="button" data-v="3" data-t="ap.calc.q5.c">AI生成，直接采用</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-sec">
+            <p class="calc-sec-title" data-t="ap.calc.sec.e">编辑与校验（修正因素，不改变等级）</p>
+
+            <div class="calc-q">
+              <p class="calc-q-label" data-t="ap.calc.q6">发布前，AI做了哪些编辑校验？</p>
+              <div class="calc-options" data-q="e6">
+                <button type="button" data-v="0" data-t="ap.calc.q6.a">未使用</button>
+                <button type="button" data-v="1" data-t="ap.calc.q6.b">机械性：改错字、标点、格式</button>
+                <button type="button" data-v="2" data-t="ap.calc.q6.c">辅助性：一致性、引用格式建议</button>
+                <button type="button" data-v="3" data-t="ap.calc.q6.d">实质性：改写或重组（计入起草维度）</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-sec">
+            <p class="calc-sec-title"><span data-t="ap.calc.sec.rec">记录留存</span></p>
+            <div class="calc-q">
+              <p class="calc-q-label" data-t="ap.calc.q7">是否保留提示词记录（PR）？</p>
+              <div class="calc-options" data-q="pr">
+                <button type="button" data-v="0" data-t="ap.calc.no">未保留</button>
+                <button type="button" data-v="1" data-t="ap.calc.yes">已保留</button>
+              </div>
+            </div>
+            <div class="calc-q">
+              <p class="calc-q-label" data-t="ap.calc.q8">是否保留人工审查确认记录（HCR）？</p>
+              <div class="calc-options" data-q="hcr">
+                <button type="button" data-v="0" data-t="ap.calc.no">未保留</button>
+                <button type="button" data-v="1" data-t="ap.calc.yes">已保留</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-out" id="calcOut" hidden>
+          <div class="calc-result-head">
+            <span class="calc-grade" id="calcGrade">AIL-—</span>
+            <span class="calc-dim" id="calcDims">构思/研究— · 起草/成文—</span>
+          </div>
+          <p class="calc-basis" id="calcBasis"></p>
+          <div class="calc-bars" id="calcBars">
+            <div class="calc-bar"><span class="calc-bar-l">I</span><span class="calc-bar-track"><i id="barI"></i></span><span class="calc-bar-n" id="barINum">0</span></div>
+            <div class="calc-bar"><span class="calc-bar-l">D</span><span class="calc-bar-track"><i id="barD"></i></span><span class="calc-bar-n" id="barDNum">0</span></div>
+          </div>
+          <p class="calc-records" id="calcRecords"></p>
+
+          <p class="calc-out-label" data-t="ap.calc.out.mark">完整标记</p>
+          <p class="calc-mark" id="calcMark"></p>
+
+          <p class="calc-out-label" data-t="ap.calc.out.disc">补充披露（可直接复制）</p>
+          <p class="calc-disc" id="calcDisc"></p>
+
+          <p class="calc-out-label" data-t="ap.calc.out.meta">页面代码（隐式标记）</p>
+          <pre class="calc-meta" id="calcMeta"></pre>
+
+          <div class="calc-actions">
+            <button type="button" class="calc-copy" id="calcCopy" data-t="ap.calc.copy">复制标记</button>
+            <button type="button" class="calc-copy" id="calcCopyDisc" data-t="ap.calc.copyd">复制补充披露</button>
+            <button type="button" class="calc-copy" id="calcCopyMeta" data-t="ap.calc.copym">复制页面代码</button>
+            <button type="button" class="calc-reset" id="calcReset" data-t="ap.calc.reset">重新选择</button>
+          </div>
+        </div>
+      </div>
+
+
+      
+      <h2 data-t="ap.h1">一、适用范围与标记对象</h2>
+      <h3 data-t="ap.h1.1">1.1 适用范围</h3>
+      <p class="doc-para" data-t="ap.p1">本说明适用于以个人或小团队名义运营、以文字为主要内容载体的独立博客站点，包括自托管博客、博客平台上的个人站点，以及以博客形态呈现的个人知识库。</p>
+      <p class="doc-para" data-t="ap.p1b">下列情形不适用本说明：生成合成服务提供者依据GB 45438—2025 应当履行的强制性标识义务；新闻出版机构、商业内容平台等组织化内容生产场景的人工智能内容标识活动。</p>
+      <h3 data-t="ap.h1.2">1.2 标记对象</h3>
+      <p class="doc-para" data-t="ap.p2">等级判定以单篇博客文章为基本单位。系列文章、专题文章及连载文章应逐篇判定，不得以站点整体等级替代单篇等级。</p>
+      <p class="doc-para" data-t="ap.p2b">文章的下列部分均属标记对象，任何一部分由人工智能实质参与形成的，都应计入相应维度：</p>
+      <ul class="doc-list">
+        <li data-t="ap.p2.l1">标题：文章的题目；</li>
+        <li data-t="ap.p2.l2">摘要与导语：文章开头用于概括或引入的文字；</li>
+        <li data-t="ap.p2.l3">关键词：用于检索和分类的词语；</li>
+        <li data-t="ap.p2.l4">正文：文章的段落、章节或全文；</li>
+        <li data-t="ap.p2.l5">图表说明与显著注释：图注、表注及醒目的脚注、边注。</li>
+      </ul>
+      <p class="doc-para" data-t="ap.p2c">文章发布后经人工智能实质性修订的，应重新判定等级并更新显式标记与隐式标记。文章中由人工智能生成的图像、音频、视频等非文字内容，其标识按GB 45438—2025 执行，不单独改变文字内容等级，但应在补充披露中说明其存在及用途。</p>
+
+      <h2 data-t="ap.h2">二、关键术语</h2>
+      <p class="doc-para" data-t="ap.p4">判定前，请先明确下列用语在本标准中的含义。更完整的定义见《桃花标准》第3 章。</p>
+      <dl class="doc-dl">
+        <dt data-t="ap.t1">实质性贡献</dt>
+        <dd data-t="ap.g1">对文章的语义结构、观点表述、论证逻辑或事实陈述产生可辨识影响的行为。拼写纠正、标点规范、格式调整、语法检查不构成实质性贡献。</dd>
+        <dt data-t="ap.t2">机械性任务</dt>
+        <dd data-t="ap.g2">不改变文本语义内容、观点组织或事实陈述的任务，包括拼写纠正、标点规范、语法检查、格式统一、同义词替换建议且建议未被大量采纳等。</dd>
+        <dt data-t="ap.t3">人类实质性修订</dt>
+        <dd data-t="ap.g3">作者对人工智能生成内容进行结构性修改、论证逻辑重组、事实核查与更正、观点补充或语气调适，使最终文本在语义上不能被视为人工智能初稿的直接呈现。</dd>
+        <dt data-t="ap.t4">人类主导权</dt>
+        <dd data-t="ap.g4">作者对文章的立意、论证结构、核心观点和最终表述保有决定权，人工智能的贡献限于局部或辅助性实质片段。</dd>
+        <dt data-t="ap.t5">补充披露</dt>
+        <dd data-t="ap.g5">在标记下方或紧邻位置附加的说明，载明所用工具、参与环节与作者所做工作。</dd>
+        <dt data-t="ap.t6">显式标记</dt>
+        <dd data-t="ap.d6">在文章页面、列表视图或订阅源中呈现的、能被读者直接感知的桃花标记。</dd>
+        <dt data-t="ap.t7">隐式标记</dt>
+        <dd data-t="ap.d7">嵌入文章文件数据、页面元数据或订阅源数据中，供机器解析和聚合的桃花标记。</dd>
+        <dt data-t="ap.t8">声明页</dt>
+        <dd data-t="ap.d8">站点设立的常设「AI使用声明」页面，说明分级体系、等级分布与联系方式。</dd>
+        <dt data-t="ap.t9">构思与研究维度（代号I）</dt>
+        <dd data-t="ap.d9">判定人工智能在选题、立意、论证框架、资料准备等环节参与程度的分级维度。</dd>
+        <dt data-t="ap.t10">起草与成文维度（代号D）</dt>
+        <dd data-t="ap.d10">判定人工智能在正文、标题、摘要、图注等文本生成环节参与程度的分级维度。</dd>
+      </dl>
+
+      <h2 data-t="ap.h3">三、等级速查</h2>
+      <p class="doc-para" data-t="ap.p5">人工智能参与度分为六级，编号AIL-0 至AIL-5。综合等级不是直接判定的对象，而是由构思与研究维度（I）、起草与成文维度（D）两个维度等级取高得出；实际判定请按「四、判定程序」，下表仅列出各等级的名称与总体特征，供速查对照。</p>
+      <table>
+        <thead><tr><th data-t="ap.th.1">等级</th><th data-t="ap.th.2">名称与判定要点</th></tr></thead>
+        <tbody>
+          <tr><td data-t="ap.r0.a">AIL-0</td><td data-t="ap.r0.b">无AI参与：全过程未使用生成式人工智能，拼写检查、搜索引擎、文献管理软件不算。</td></tr>
+          <tr><td data-t="ap.r1.a">AIL-1</td><td data-t="ap.r1.b">AI辅助工具性使用：仅用于拼写、标点、语法、格式等机械性任务。</td></tr>
+          <tr><td data-t="ap.r2.a">AIL-2</td><td data-t="ap.r2.b">AI辅助思考与准备：辅助选题、检索、提纲、标题候选，正文由作者独立完成。</td></tr>
+          <tr><td data-t="ap.r3.a">AIL-3</td><td data-t="ap.r3.b">AI协同写作：生成部分段落，作者保有立意、结构、观点决定权并作实质改写整合。</td></tr>
+          <tr><td data-t="ap.r4.a">AIL-4</td><td data-t="ap.r4.b">AI生成初稿，人类实质性修订：初稿由AI生成，作者重写、重组、核查、补充。</td></tr>
+          <tr><td data-t="ap.r5.a">AIL-5</td><td data-t="ap.r5.b">AI生成，人类仅审阅确认：全文由AI生成，作者通读、调整标题或格式后发布。</td></tr>
+        </tbody>
+      </table>
+
+      <h2 data-t="ap.h4">四、判定程序</h2>
+      <p class="doc-para" data-t="ap.h4.intro">综合等级由构思与研究维度（I）、起草与成文维度（D）两个维度等级取高确定。请按顺序先分别判定两个维度，再取较高者作为综合等级。</p>
+
+      <h3 data-t="ap.h4.1">4.1 步骤一　判定构思与研究维度（I）</h3>
+      <p class="doc-para" data-t="ap.s1a">对照下表，从上至下逐行核对，找到与本篇文章相符的第一行，该行所示即为构思与研究维度等级（I）。</p>
+      <table>
+        <thead><tr><th data-t="ap.th.code">代号</th><th data-t="ap.th.involve.i">人工智能在构思与研究的参与</th></tr></thead>
+        <tbody>
+          <tr><td data-t="ap.i0a">I0</td><td data-t="ap.i0">未参与。选题、立意、论证框架和资料准备均由作者独立完成。</td></tr>
+          <tr><td data-t="ap.i1a">I1</td><td data-t="ap.i1">仅工具性辅助。使用人工智能检索、整理格式等，不影响立意与框架，未形成实质构思贡献。</td></tr>
+          <tr><td data-t="ap.i2a">I2</td><td data-t="ap.i2">辅助思考与准备。人工智能提供选题关键词、检索线索、框架建议等，作者选定、核对并深化；立意与框架的主导权在作者。</td></tr>
+          <tr><td data-t="ap.i3a">I3</td><td data-t="ap.i3">协同构思。选题、立意或论证框架由作者与人工智能共同确定，人工智能提出实质性的论证结构并被部分采用。</td></tr>
+          <tr><td data-t="ap.i4a">I4</td><td data-t="ap.i4">主导构思。选题、立意和论证框架主要由人工智能拟定，作者作实质性调整、取舍和确认。</td></tr>
+          <tr><td data-t="ap.i5a">I5</td><td data-t="ap.i5">完全主导。选题、立意和论证框架完全由人工智能拟定，作者仅作确认。</td></tr>
+        </tbody>
+      </table>
+
+      <h3 data-t="ap.h4.2">4.2 步骤二　判定起草与成文维度（D）</h3>
+      <p class="doc-para" data-t="ap.s2a">对照下表，从上至下逐行核对，找到与本篇文章相符的第一行，该行所示即为起草与成文维度等级（D）。</p>
+      <table>
+        <thead><tr><th data-t="ap.th.code">代号</th><th data-t="ap.th.involve.d">人工智能在起草与成文的参与</th></tr></thead>
+        <tbody>
+          <tr><td data-t="ap.d0a">D0</td><td data-t="ap.d0">未参与。正文、标题、摘要等文本均由作者独立撰写。</td></tr>
+          <tr><td data-t="ap.d1a">D1</td><td data-t="ap.d1">机械性处理。人工智能仅用于拼写、标点、语法、格式等机械性任务，未改变语义。</td></tr>
+          <tr><td data-t="ap.d2a">D2</td><td data-t="ap.d2">辅助成文。人工智能生成附属文本（标题、摘要、关键词、图注）或者个别措辞被采用，未改变正文语义与论证结构。</td></tr>
+          <tr><td data-t="ap.d3a">D3</td><td data-t="ap.d3">协同起草。人工智能生成部分段落初稿，作者实质改写、整合；正文主体与论证结构的主导权在作者。</td></tr>
+          <tr><td data-t="ap.d4a">D4</td><td data-t="ap.d4">生成初稿、人类实质性修订。人工智能生成完整初稿，作者对结构、论证或者事实作实质性修订。</td></tr>
+          <tr><td data-t="ap.d5a">D5</td><td data-t="ap.d5">生成全文、人类仅审阅确认。人工智能生成全文，作者仅作审阅确认或者轻微调整。</td></tr>
+        </tbody>
+      </table>
+
+      <h3 data-t="ap.h4.3">4.3 步骤三　确定综合等级</h3>
+      <p class="doc-para" data-t="ap.s2b">综合等级取两个维度等级中的较高者，即 AIL = max(I, D)。因此综合等级必然与较高的那个维度等级相同，可以不与较低的那个维度等级相同；不得高于或者低于两者中的较高者。两个维度等级相差两级或者以上时，宜在补充披露中说明原因。</p>
+      <p class="doc-para" data-t="ap.s2c">综合等级取高示例：</p>
+      <table>
+        <thead><tr><th data-t="ap.th.3">构思与研究（I）</th><th data-t="ap.th.4">起草与成文（D）</th><th data-t="ap.th.5">综合等级</th></tr></thead>
+        <tbody>
+          <tr><td data-t="ap.s2r1a">I0</td><td data-t="ap.s2r1b">D0</td><td data-t="ap.s2r1c">AIL-0</td></tr>
+          <tr><td data-t="ap.s2r2a">I2</td><td data-t="ap.s2r2b">D0</td><td data-t="ap.s2r2c">AIL-2</td></tr>
+          <tr><td data-t="ap.s2r3a">I1</td><td data-t="ap.s2r3b">D4</td><td data-t="ap.s2r3c">AIL-4</td></tr>
+          <tr><td data-t="ap.s2r4a">I2</td><td data-t="ap.s2r4b">D3</td><td data-t="ap.s2r4c">AIL-3</td></tr>
+          <tr><td data-t="ap.s2r5a">I2</td><td data-t="ap.s2r5b">D4</td><td data-t="ap.s2r5c">AIL-4</td></tr>
+        </tbody>
+      </table>
+      <p class="doc-para" data-t="ap.s2d">由上表可见，只要起草与成文维度达到D4 或者D5，无论构思与研究维度多低，综合等级都不低于AIL-4 或者AIL-5；反之，若正文完全由作者撰写、仅构思环节借助人工智能，综合等级通常不高于AIL-2。</p>
+
+      <h3 data-t="ap.h4.4">4.4 步骤四　书写标记</h3>
+      <p class="doc-para" data-t="ap.s3a">标记格式固定，依次为综合等级、等级名称、两个维度等级：</p>
+      <p class="mark-spec" data-t="ap.mark">桃花·AIL-3｜AI协同写作｜I2·D3</p>
+      <p class="doc-para" data-t="ap.s3b">标记应置于文章标题下方、正文之前，作为独立元素呈现，与正文保持不小于1.5 倍行距的间距。综合等级为AIL-0 时，可省略维度部分。</p>
+
+      <h3 data-t="ap.h4.5">4.5 步骤五　发布前复核</h3>
+      <ol class="doc-list">
+        <li data-t="ap.s4a">依据判定程序重新确认综合等级及两个维度等级；</li>
+        <li data-t="ap.s4b">确认显式标记已置于规定位置，文字与等级一致；</li>
+        <li data-t="ap.s4c">确认隐式标记与显式标记语义一致；</li>
+        <li data-t="ap.s4d">确认补充披露内容与等级判定一致；</li>
+        <li data-t="ap.s4e">确认本站声明页已设立或已更新。</li>
+      </ol>
+
+<h2 data-t="ap.h5">五、两个维度的判定详解</h2>
+      <p class="doc-para" data-t="ap.v0">两个维度是等级判定的核心。判定时分别就「想」和「写」两个环节，看人工智能的贡献最终有多少留在了文章里。</p>
+
+      <h3 data-t="ap.h5.1">5.1 构思与研究维度（代号I）</h3>
+      <p class="doc-para" data-t="ap.v1">本维度回答一个问题：文章的选题、立意、框架和资料准备，人工智能参与了多少。它涵盖四类活动：</p>
+      <ul class="doc-list">
+        <li data-t="ap.v1.a"><strong>选题提出与意图形成</strong>：写什么、为什么写、写给谁。若人工智能仅提供选题关键词列表、作者自行选定并深化，属I2；若选题和写作意图基本由人工智能拟定，参与程度更高。</li>
+        <li data-t="ap.v1.b"><strong>立意与论证框架的形成</strong>：文章的中心观点与结构。作者自己立论、人工智能仅作反驳性压力测试，属I2；直接沿用人工智能拟定的提纲逐段展开，则不应判为I2。</li>
+        <li data-t="ap.v1.c"><strong>背景知识与资料准备</strong>：检索、阅读、整理。人工智能提供检索摘要或资料线索、作者自行核对原文并形成观点，属I2；作者直接采用人工智能整理的材料而未核对，参与程度更高。</li>
+        <li data-t="ap.v1.d"><strong>对既有观点的检验与补充</strong>：反驳、压力测试、补强。人工智能承担此类检验而作者据以调整论证，属I2 范畴。</li>
+      </ul>
+      <p class="doc-para" data-t="ap.v1.note">判定要点：本维度只看「想」这一半，不看正文由谁写。即使正文完全由作者撰写，只要提纲、框架或资料由人工智能实质提供，本维度仍应相应定级。</p>
+
+      <h3 data-t="ap.h5.2">5.2 起草与成文维度（代号D）</h3>
+      <p class="doc-para" data-t="ap.v2">本维度回答一个问题：文章的字——正文、标题、摘要、图注——人工智能写了多少。它涵盖四类活动：</p>
+      <ul class="doc-list">
+        <li data-t="ap.v2.a"><strong>正文段落、章节或全文的生成</strong>：人工智能生成段落初稿、作者实质改写整合，属D3；生成完整初稿、作者实质修订，属D4；生成全文、作者仅审阅，属D5。</li>
+        <li data-t="ap.v2.b"><strong>段落改写、扩写、缩写</strong>：属生成性转换。构成文章主体且作者仅审阅的，按D5 计；作者实质修订的，按D4 计；仅涉及局部片段且作者保有主导权的，可按D3 计。</li>
+        <li data-t="ap.v2.c"><strong>标题、摘要、导语、图注的生成或改写</strong>：附属文本的参与计入本维度。附属文本构成核心论证或主要叙述时，按其对文章整体的语义贡献定级。</li>
+        <li data-t="ap.v2.d"><strong>表述方案、措辞方案的生成与被采用程度</strong>：人工智能提供措辞备选、作者选择性采用，按实际进入正文的程度计入。</li>
+      </ul>
+      <p class="doc-para" data-t="ap.v2.note">判定要点：本维度只看「写」这一半。判断的关键不在于修改了多少字，而在于结构和判断是否被作者动过——只换措辞、未动结构和事实，仍属D5；改了论证逻辑和事实，才谈得上D4。</p>
+
+      <h2 data-t="ap.h6">六、编辑与校验的修正因素</h2>
+      <p class="doc-para" data-t="ap.v3">编辑与校验环节的人工智能参与不单独设维度，作为修正因素记录，分三类：</p>
+      <ul class="doc-list">
+        <li data-t="ap.v3.a"><strong>机械性编辑与校验</strong>：仅拼写、标点、语法、格式。仅作记录，不改变等级。</li>
+        <li data-t="ap.v3.b"><strong>辅助性编辑与校验</strong>：一致性检查、事实线索核查建议、引用格式建议，未改变语义结构、论证逻辑或事实陈述。仅作记录，不改变等级。</li>
+        <li data-t="ap.v3.c"><strong>实质性生成性编辑</strong>：对语义结构、论证逻辑或事实陈述产生可辨识影响的改写、重组或生成。应回计入起草与成文维度重新判定，不得仅作修正因素记录。</li>
+      </ul>
+
+      <h2 data-t="ap.h7">七、边界与疑难情形</h2>
+      <p class="doc-para" data-t="ap.v4">下列情形容易判错，请对照处理：</p>
+      <dl class="doc-dl">
+        <dt data-t="ap.j1.t">只改了错别字</dt>
+        <dd data-t="ap.j1.d">用过生成式人工智能即为AIL-1，即使只改了一个标点，也不得标AIL-0。</dd>
+        <dt data-t="ap.j2.t">改了三千字</dt>
+        <dd data-t="ap.j2.d">修改字数不作依据。只换措辞、未动结构和事实，起草与成文维度仍为D5。</dd>
+        <dt data-t="ap.j3.t">人工智能写的段落我又重写</dt>
+        <dd data-t="ap.j3.d">按最终稿判定，被整体重写的段落不计其贡献，等级相应降低。</dd>
+        <dt data-t="ap.j4.t">只是被引用</dt>
+        <dd data-t="ap.j4.d">明确标识为引用、分析或对比对象的，不计入起草，但应在标记或补充披露中说明。</dd>
+        <dt data-t="ap.j5.t">用了多个工具、生成好几轮</dt>
+        <dd data-t="ap.j5.d">按最终文本中贡献最高的环节判定，不看轮次和次数。</dd>
+        <dt data-t="ap.j6.t">翻译、改写、扩写、缩写</dt>
+        <dd data-t="ap.j6.d">属生成性转换。构成主体且仅审阅确认的为D5；实质修订的为D4；仅局部片段且保有主导权的为D3。</dd>
+        <dt data-t="ap.j7.t">拿不准</dt>
+        <dd data-t="ap.j7.d">从高判定，并在补充披露中说明疑问所在。</dd>
+        <dt data-t="ap.j8.t">人工智能生成标题、摘要、关键词</dt>
+        <dd data-t="ap.j8.d">附属文本的参与应计入起草与成文维度，不得因此整体归入AIL-0 或AIL-1。</dd>
+        <dt data-t="ap.j9.t">人工智能内容作为对比批判对象</dt>
+        <dd data-t="ap.j9.d">已明确标识的，不计入起草与成文维度，但应说明其存在与性质。</dd>
+        <dt data-t="ap.j10.t">系列文章逐篇处理</dt>
+        <dd data-t="ap.j10.d">不得以站点整体等级或某篇代表等级替代每篇文章的等级。</dd>
+      </dl>
+
+      <h2 data-t="ap.h8">八、标记的书写与呈现</h2>
+
+      <h3 data-t="ap.h8.1">8.1 显式标记</h3>
+      <p class="doc-para" data-t="ap.v5">显式标记按固定顺序书写：标准简称、综合等级、等级名称、两个维度等级。综合等级为AIL-0 时省略维度部分；AIL-1 至AIL-5 宜标注两个维度。列表页与订阅源中可采用简化形式「桃花·AIL-n」。</p>
+
+      <h3 data-t="ap.h8.2">8.2 补充披露</h3>
+      <p class="doc-para" data-t="ap.v6">补充披露置于标记下方或紧邻位置，宜包含：所用人工智能工具的名称或类型、参与的具体环节、作者本人完成的主要工作、提示词记录或人工审查记录的标识。文字应简洁明确，不得使用「部分辅助」等模糊表述。</p>
+
+      <h3 data-t="ap.h8.3">8.3 隐式标记</h3>
+      <p class="doc-para" data-t="ap.v7">隐式标记以页面元数据为载体，字段名采用英文小写字母与连字符组合，取值采用等级编号。推荐字段如下：</p>
+      <table>
+        <thead><tr><th data-t="ap.th.f1">字段</th><th data-t="ap.th.f2">取值</th><th data-t="ap.th.f3">说明</th></tr></thead>
+        <tbody>
+          <tr><td><code>taohua-ail</code></td><td data-t="ap.meta.a">AIL-0…AIL-5</td><td data-t="ap.meta.a2">综合等级，必填。</td></tr>
+          <tr><td><code>taohua-ail-ideation</code></td><td data-t="ap.meta.b">0…5</td><td data-t="ap.meta.b2">构思与研究维度，取数字。</td></tr>
+          <tr><td><code>taohua-ail-drafting</code></td><td data-t="ap.meta.c">0…5</td><td data-t="ap.meta.c2">起草与成文维度，取数字。</td></tr>
+          <tr><td><code>taohua-pr</code></td><td data-t="ap.meta.d">true/false</td><td data-t="ap.meta.d2">是否保留提示词记录。</td></tr>
+          <tr><td><code>taohua-hcr</code></td><td data-t="ap.meta.e">true/false</td><td data-t="ap.meta.e2">是否保留人工审查记录。</td></tr>
+        </tbody>
+      </table>
+      <pre><code>&lt;meta name="taohua-ail" content="AIL-3"&gt;
+&lt;meta name="taohua-ail-ideation" content="2"&gt;
+&lt;meta name="taohua-ail-drafting" content="3"&gt;
+&lt;meta name="taohua-pr" content="false"&gt;
+&lt;meta name="taohua-hcr" content="true"&gt;</code></pre>
+
+      <h3 data-t="ap.h8.4">8.4 声明页</h3>
+      <p class="doc-para" data-t="ap.v8">站点宜设常设的「AI使用声明」页面，从导航或页脚可达，应说明分级体系、等级分布、历史文章处理方式及联系方式；宜说明常用工具类型、作者立场、判定流程与常见问题。声明页不替代单篇文章的标记。</p>
+
+      <h2 data-t="ap.h9">九、判定示例</h2>
+
+      <h3 data-t="ap.h9.1">9.1 示例一：提纲辅助</h3>
+      <p class="doc-para" data-t="ap.x1a">一篇散文：作者自行确定主题与情感基调，用人工智能列了五个段落提纲，作者选了其中两个、调整结构后采用，正文全部自己写。</p>
+      <p class="doc-para" data-t="ap.x1b">判定：构思与研究维度，人工智能参与提纲生成，经作者实质调整，判I2；起草与成文维度，正文由作者独立完成，判D0。综合等级取较高者，AIL-2。</p>
+      <p class="mark-spec" data-t="ap.x1c">桃花·AIL-2｜AI辅助思考与准备｜I2·D0</p>
+
+      <h3 data-t="ap.h9.2">9.2 示例二：协同写作</h3>
+      <p class="doc-para" data-t="ap.x2a">一篇三千字的文章：选题与观点由作者确定；提纲由人工智能生成，作者调整结构后采用；正文由作者独立撰写；其中两段背景介绍由人工智能起草，作者查证后补充数据并改写；发布前用人工智能检查错别字。</p>
+      <p class="doc-para" data-t="ap.x2b">判定：构思与研究维度，人工智能仅参与提纲，判I2；起草与成文维度，两段背景经人工智能起草、由作者改写，未构成主体，判D3；检查错别字属机械性编辑，不作调整。综合取高，AIL-3。</p>
+      <p class="mark-spec" data-t="ap.x2c">桃花·AIL-3｜AI协同写作｜I2·D3</p>
+
+      <h3 data-t="ap.h9.3">9.3 示例三：初稿修订</h3>
+      <p class="doc-para" data-t="ap.x3a">一篇科普文章：作者拟定了选题、要点和参考资料，让人工智能生成全文初稿，然后重写了开头和结尾、把三四段对调、删除两处不准确表述、补充一段自己的分析，再逐段核对数据。</p>
+      <p class="doc-para" data-t="ap.x3b">判定：构思与研究维度，选题、要点、资料由作者提供，判I1 至I2；起草与成文维度，人工智能生成完整初稿，作者作结构性修改、事实核查与观点补充，判D4。综合取高，AIL-4。</p>
+      <p class="mark-spec" data-t="ap.x3c">桃花·AIL-4｜AI生成初稿，人类实质性修订｜I2·D4</p>
+
+      <h2 data-t="ap.h10">十、常见问题</h2>
+      <dl class="doc-dl">
+        <dt data-t="ap.q1">用了拼写检查算不算AIL-0？</dt>
+        <dd data-t="ap.q1d">传统拼写检查器、语法高亮、搜索引擎、参考文献管理软件均非生成式工具，不影响AIL-0。但凡使用过生成式人工智能，即使只改错别字，也不再是AIL-0。</dd>
+        <dt data-t="ap.q2">改得多就一定是AIL-4 吗？</dt>
+        <dd data-t="ap.q2d">不是。修改字数不作为依据。改了三千字但只是换措辞，起草与成文维度仍是D5；改了三百字却推翻了论证，才是D4。</dd>
+        <dt data-t="ap.q3">标题让AI拟，正文自己写，算什么？</dt>
+        <dd data-t="ap.q3d">标题属附属文本，其参与计入起草与成文维度。标题被直接采用时，通常不低于D2；正文独立完成，构思与研究维度可另行判低。</dd>
+        <dt data-t="ap.q4">AI生成的内容我只是引用了一下，要标吗？</dt>
+        <dd data-t="ap.q4d">已明确标识为引用、分析、批判或对比对象的，不计入起草与成文维度，但应在标记或补充披露中说明其存在和性质。</dd>
+        <dt data-t="ap.q5">用了好几个AI、来回改了好几轮，怎么判？</dt>
+        <dd data-t="ap.q5d">按最终文本中实质性贡献最高的环节判定，不看工具数量和轮次。</dd>
+        <dt data-t="ap.q6">翻译、扩写、缩写算哪一类？</dt>
+        <dd data-t="ap.q6d">属生成性转换，按转换结果对最终文本的贡献判定：构成主体且仅审阅为D5，实质修订为D4，局部片段且保有主导权为D3。</dd>
+        <dt data-t="ap.q7">拿不准该标哪级怎么办？</dt>
+        <dd data-t="ap.q7d">从高判定，并在补充披露中说明疑问事项。这是标准明文规定的「不确定从高」。</dd>
+        <dt data-t="ap.q8">AIL-0 要不要标？</dt>
+        <dd data-t="ap.q8d">要。AIL-0 文章也应标记，以区别于「未标记」状态。</dd>
+        <dt data-t="ap.q9">站点声明页和单篇标记什么关系？</dt>
+        <dd data-t="ap.q9d">站点级声明不替代单篇文章的标记，二者并存。</dd>
+        <dt data-t="ap.q10">标记能代替法律强制标识吗？</dt>
+        <dd data-t="ap.q10d">不能。桃花标记不替代法律、法规或强制性标准要求的其他标识义务。</dd>
+        <dt data-t="ap.q11">标错了可以改吗？</dt>
+        <dd data-t="ap.q11d">可以。发布后发现等级判定错误或标记缺失的，应及时更正，并宜在文章修订记录中注明标记的变更情况。</dd>
+        <dt data-t="ap.q12">两个维度相差两级以上要特别说明吗？</dt>
+        <dd data-t="ap.q12d">要。两个维度等级相差两级或以上的，宜在声明页或补充披露中简要说明差异原因，例如「构思由人工智能辅助完成，正文完全由作者撰写」。</dd>
+
+      </dl>
+
+      <h2 data-t="ap.h11">十一、发布前自检清单</h2>
+      <p class="doc-para" data-t="ap.c1">每次发布前，请逐项核对：</p>
+      <ol class="doc-list">
+        <li data-t="ap.c1a">已按判定程序重新确认综合等级与两个维度等级；</li>
+        <li data-t="ap.c1b">显式标记已置于标题下方或正文起始处，文字与等级一致；</li>
+        <li data-t="ap.c1c">隐式标记与显式标记语义一致；</li>
+        <li data-t="ap.c1d">补充披露内容与等级判定一致，无夸大或模糊表述；</li>
+        <li data-t="ap.c1e">声明页已设立或已更新；</li>
+        <li data-t="ap.c1f">修订文章的标记已随修订同步更新。</li>
+      </ol>
+
+      <h2 data-t="ap.logo.h">十二、标志使用</h2>
+      <p class="doc-para" data-t="ap.logo.use">参照《桃花标准》的博客，可以在页脚、文章末尾或者声明页使用本站标志，表示该站点采用本分级方式。</p>
+      <p class="logo-sample"><img src="logo.svg" alt="桃花计划" width="28" height="28"><span>桃花计划 · Taohua Project</span></p>
+      <p class="doc-para" data-t="ap.f2">站点标志文件地址为 <code>https://taohua.kfdzcoffee.cn/logo.svg</code>，引用方式：</p>
+      <pre><code>&lt;img src="https://taohua.kfdzcoffee.cn/logo.svg" alt="桃花计划" width="28" height="28"&gt;</code></pre>
+      <p class="doc-para" data-t="ap.logo.limit">使用标志时不得改动图形、配色与比例，不得以任何方式暗示本站对具体文章、博客或者个人的认证、推荐或者背书。标志仅表示该站点参照本分级方式，不构成对内容质量或者人工智能参与程度的担保。</p>
+
+      <h3 data-t="ap.badge.h">12.1 参与站点徽标</h3>
+      <p class="doc-para" data-t="ap.badge.p">博客可以在页脚、文章末尾或者声明页放置下列徽标，向读者表明本站是桃花计划参与站点。选择语言与图片形式后复制代码，粘贴到文章的 HTML 中即可。</p>
+
+      <div class="badge-demo" id="badgeDemo">
+        <div class="badge-langs" id="badgeLangs"></div>
+        <div class="badge-langs badge-modes" id="badgeModes"></div>
+        <div class="badge-preview" id="badgePreview"></div>
+        <pre class="badge-code" id="badgeCode"></pre>
+        <div class="badge-foot"><button type="button" class="badge-copy" id="badgeCopy" data-t="ap.badge.copy">复制代码</button></div>
+      </div>
+
+      <h3 data-t="ap.badge.mark.h">12.2 标记的框式呈现</h3>
+      <p class="doc-para" data-t="ap.badge.mark.p">如不使用纯文本标记，也可将标记置于浅色圆角框内居中显示，观感与本站页脚标记相近。下列代码以 AIL-3 为例，框内左侧为站点标志、末尾为指向本站的链接；请将等级、等级名称与两个维度等级替换为实际判定结果。</p>
+
+      <div class="badge-demo">
+        <div class="badge-preview" id="markPreview"></div>
+        <pre class="badge-code" id="markCode"></pre>
+      </div>
+
+      <h2 data-t="ap.h12">十三、附则</h2>
+      <p class="doc-para" data-t="ap.f1">本说明为《桃花标准》的配套文件，不具有独立效力，与正文不一致时以正文为准。</p>
+
+    </article>
+    </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-top"><span class="footer-brand"><b data-t="brand">桃花计划</b> · Taohua Project</span><a href="mailto:me@kfdzcoffee.cn">me@kfdzcoffee.cn</a><span class="tm tm-small" data-t="footer.mark">桃花·AIL-4｜AI生成初稿，人类实质性修订｜I3·D4</span></div>
+    <p class="footer-copy">Copyright © 2026 <a href="https://kfdzcoffee.cn" target="_blank" rel="noopener">Kfdzcoffee</a> &amp; Taohua Project. All Rights Reserved.</p>
+  </div>
+</footer>
+<script src="assets/i18n.js?v=20261130l"></script>
+<script src="assets/app.js?v=20261130l"></script>
+</body>
+</html>
