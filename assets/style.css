@@ -641,6 +641,22 @@ main.wrap:not(.is-cover)::before {
 
 .nf-links li:first-child a:hover { background: #a94f6b; border-color: #a94f6b; color: #fff; }
 
+.doc-para a,
+.doc-note a,
+.doc-list a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(194, 96, 125, .35);
+  transition: border-color .15s, color .15s;
+}
+
+.doc-para a:hover,
+.doc-note a:hover,
+.doc-list a:hover {
+  border-bottom-color: var(--accent);
+  color: #a94f6b;
+}
+
 .logo-sample {
   display: inline-flex;
   align-items: center;
@@ -1296,6 +1312,14 @@ body.is-cover main.wrap {
 }
 
 .person-links { display: flex; gap: 18px; font-size: 13.5px; }
+
+.org-avatar {
+  background: #fdf3f7;
+  border: 1px solid var(--line);
+  padding: 7px;
+  box-sizing: border-box;
+  object-fit: contain;
+}
 
 .person-links a {
   color: var(--accent);
